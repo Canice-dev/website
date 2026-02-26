@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+  <title>Document</title>
+</head>
+<body>
+  <!--Navbar-->
+  <nav class="navbar navbar-expand-lg bg-dark navbar-dark py-3 fixed-top">
+    <div class="container">
+      <a href="#" class="navbar-brand">Portfolio</a>
+      <button 
+        class="navbar-toggler" 
+        type="button" 
+        data-bs-toggle="collapse" 
+        data-bs-target="#navmenu"
+        aria-controls="navmenu"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navmenu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a href="#Home" class="nav-link">Home</a>
+          </li>
+          <li class="nav-item">
+            <a href="#About" class="nav-link">About</a>
+          </li>
+          <li class="nav-item">
+            <a href="#Skills" class="nav-link">Skills</a>
+          </li>
+          <li class="nav-item">
+            <a href="#Projects" class="nav-link">Projects</a>
+          </li>
+          <li class="nav-item">
+            <a href="#Contact" class="nav-link">Contact</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <section id="Home" class="bg-dark text-light p-5 text-center text-sm-start">
+    <div class="container p-4">
+      <div class="d-sm-flex align-items-center justify-content-between">
+        <div>
+          <h1>Hi, I'm Canice Aba, <span class="text-warning">Bsc Computer Science Student and Coding Enthusiast</span> 
+          </h1>
+          <p class="lead my-4">A third-year undergraduate Bsc computer science student at the university of Nigeria, Nsukka UNN</p>
+          <button class="btn btn-custom btn-lg">Download CV</button>
+        </div>
+        <img class="img-fluid w-50" src="/profile img/IMG_20260210_212946.webp" alt="">
+      </div>
+    </div>
+  </section>
+  <section id="About" class="bg-custom text-light p-5 lead text-center">
+    <div class="container">
+      <h3 class="p-4">About Me</h3>
+      <p class="my-4">I’m Canice Aba, a passionate and God-fearing Web Developer dedicated to crafting modern, responsive, and user-focused digital experiences.
+            My journey began with HTML and CSS, and over time, I’ve mastered technologies like JavaScript, React, git and Node.js.
+          I take pride in transforming creative ideas into functional, visually appealing, and high-performing websites that don’t just look great but makes an impact. Every project I build reflects my commitment to excellence, creativity, and faith-driven purpose. I specialize in building scalable and efficient applications. I am dedicated to delivering high-quality code and collaborating with teams to achieve project goals. I work towards bring ideas to life!
+        </p>
+    </div>
+  </section>
+  <section id="Skills" class="p-5 lead">
+    <div class="container">
+      <h3 class="text-center p-4">Skills</h3>
+      <p class="my-4">
+        I am a full-stack web developer with hands-on experience building responsive and dynamic web applications. My technical skill set includes both front-end and back-end development, version control, and modern development tools.
+      </p>
+      <div class="row text">
+        <div class="col-md">
+          <h3 class="my-4">Frontend Development</h3>
+          <p>HTML5 – Structuring clean, semantic, and accessible web pages</p>
+          <p>CSS3 – Styling responsive layouts and modern UI designs</p>
+          <p>Bootstrap – Building mobile-first and responsive interfaces efficiently</p>
+          <p>JavaScript (ES6+) – Creating interactive and dynamic user experiences</p>
+          <p>React – Developing reusable components and single-page applications</p>
+        </div>
+        <div class="col-md">
+          <h3 class="my-4">Backend Development</h3>
+          <p>Node.js – Building scalable server-side applications</p>
+          <p>RESTful API development and server-side logic</p>
+        </div>
+        <div class="col-md">
+          <h3 class="my-4">Database</h3>
+          <p>MongoDB – Designing and managing NoSQL databases</p>
+        </div>
+        <div class="col-md">
+          <h3 class="my-4">Tools & Version Control</h3>
+          <p>Git – Version control and collaborative development</p>
+          <p>GitHub – Repository management and project collaboration</p>
+          <p>npm – Managing project dependencies and packages</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="Projects" class="bg-custom text-light p-5 lead text-center">
+    <div class="container">
+      <h3 class="p-4">Projects</h3>
+      <div class="row text-center g-4">
+        <div class="col-md">123</div>
+        <div class="col-md">123</div>
+        <div class="col-md">123</div>
+        <div class="col-md">123</div>
+      </div>
+    </div>
+  </section>
+  <section id="Contact" class="p-5 lead ">
+    <div class="container ">
+      <div class="text-center p-4"><h3>Contact</h3></div>
+      <div class="card shadow-sm mx-auto" style="max-width: 500px;">
+        <div class="card-body p-4">
+          <form id="contact-form" action="https://formspree.io/f/mjgepjdy" method="POST">
+            <!-- Name -->
+            <div class="mb-3">
+              <label for="name" class="form-label">Name</label>
+              <input type="text" class="form-control" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <!-- Email -->
+            <div class="mb-3">
+              <label for="email" class="form-label">Email address</label>
+              <input type="email" class="form-control" id="email" name="email" placeholder="your@email.com" required>
+            </div>
+            <!-- Message -->
+            <div class="mb-4">
+              <label for="message" class="form-label">Message</label>
+              <textarea class="form-control" id="message" name="message" rows="4" placeholder="Your message..." required></textarea>
+            </div>
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-custom w-100" id="submit-btn">
+              Send Message
+            </button>
+            <!-- Status Message -->
+            <div id="status" class="mt-3 text-center"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="p-5">
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-whatsapp" viewBox="0 0 16 16">
+          <path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/>
+        </svg>&nbsp+2349112376172
+      </div><br>
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+          <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+        </svg>&nbspcanice.aba.dev@gmail.com
+      </div><br>
+      <div>
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16">
+          <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+  <!-- CONTACT SECTION END -->
+  <!--remember this one
+  Bootstrap JS
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  -->
+  </section>
+  <footer class="p-5 bg-dark text-white text-center position-relative">
+    <div class="container">
+      <p class="lead">Copyright &copy; 2026 Canice Aba</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+  <script src="index.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+/* Hamburger to X Animation */
+.navbar-toggler {
+  border: none;
+  background: transparent !important;
+  padding: 10px;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+/* ADD THIS LINE */
+.navbar-toggler-icon {
+  background-image: none !important; 
+}
+
+.navbar-toggler-icon {
+  position: relative;
+  width: 25px;
+  height: 2px;
+  background-color: white;
+  display: inline-block;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon::before, .navbar-toggler-icon::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  width: 25px;
+  height: 2px;
+  background-color: white;
+  transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon::before { top: -8px; }
+.navbar-toggler-icon::after { top: 8px; }
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+  background-color: transparent;
+}
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::before {
+  transform: rotate(45deg);
+  top: 0;
+}
+
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon::after {
+  transform: rotate(-45deg);
+  top: 0;
+}
+
+/* Hide Bootstrap's default toggler icon background */
+.navbar-toggler-icon {
+  background-image: none !important;
+}
+
+
+/* Custom background color for sections */
+  .bg-custom {
+    background-color: #1459e5		 !important; /* Purple example - change to any color */
+  }
+
+  /* Custom button color */
+  .btn-custom {
+    background-color: #1459e5;
+    border-color: #1459e5;
+    color: white;
+  }
+
+  .btn-custom:hover {
+    background-color: #2477dd;
+    border-color: #2477dd;
+    color: white;
+  }
